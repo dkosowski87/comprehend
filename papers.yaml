@@ -260,6 +260,9 @@ papers:
 - url: https://arxiv.org/abs/2603.26181
   slug: arxiv-2603-26181
   title: 'GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport'
+- url: https://arxiv.org/pdf/2010.04159
+  slug: arvix-2010-04159
+  title: 'DEFORMABLE DETR: DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION'
 - url: https://arxiv.org/abs/2603.25706
   slug: arxiv-2603-25706
   title: 'Wan-Weaver: Interleaved Multi-modal Generation via Decoupled Training'
@@ -287,6 +290,9 @@ papers:
 - url: https://arxiv.org/abs/2603.09116
   slug: arxiv-2603-09116
   title: 'MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging'
+- url: https://arxiv.org/pdf/2304.07527
+  slug: arxiv-2304-07527
+  title: 'Align-detr: Improving detr with simple iou-aware bce loss'
 - url: https://arxiv.org/abs/2603.03960
   slug: arxiv-2603-03960
   title: Structural Action Transformer for 3D Dexterous Manipulation
@@ -308,6 +314,9 @@ papers:
 - url: https://arxiv.org/abs/2602.22667
   slug: arxiv-2602-22667
   title: Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes
+- url: https://arxiv.org/abs/2203.03605
+  slug: arxiv-2203-03605
+  title: 'DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection'
 - url: https://arxiv.org/abs/2602.22639
   slug: arxiv-2602-22639
   title: 'QuadSync: Quadrifocal Tensor Synchronization via Tucker Decomposition'
