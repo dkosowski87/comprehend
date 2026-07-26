@@ -176,6 +176,9 @@ papers:
 - url: https://arxiv.org/abs/2503.20020
   slug: arxiv-2503-20020
   title: 'Gemini Robotics: Bringing AI into the Physical World'
+- url: https://proceedings.neurips.cc/paper_files/paper/2022/file/6fc46679a7ba2ec82183cf01b80e5133-Paper-Conference.pdf
+  slug: neurips-2022-datamux
+  title: 'DataMUX: Data Multiplexing for Neural Networks'
 - url: https://arxiv.org/abs/2605.13465
   slug: arxiv-2605-13465
   title: Z-Order Transformer for Feed-Forward Gaussian Splatting
