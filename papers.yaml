@@ -140,6 +140,9 @@ papers:
 - url: https://arxiv.org/abs/2408.11039
   slug: arxiv-2408-11039
   title: 'Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model'
+- url: https://arxiv.org/pdf/2510.10274
+  slug: arxiv-2510-10274
+  title: 'X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model'
 - url: https://arxiv.org/abs/2411.04996
   slug: arxiv-2411-04996
   title: 'Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models'
@@ -230,6 +233,12 @@ papers:
 - url: https://arxiv.org/abs/2604.18811
   slug: arxiv-2604-18811
   title: 'Rethinking Dataset Distillation: Hard Truths about Soft Labels'
+- url: https://openreview.net/pdf?id=FPnUhsQJ5B
+  slug: openreview-FPnUhsQJ5B
+  title: 'Scaling Rectified Flow Transformers for High-Resolution Image Synthesis'
+- url: https://arxiv.org/pdf/2508.15761
+  slug: arxiv-2508-15761
+  title: 'WAVER: WAVE YOUR WAY TO LIFELIKE VIDEO GENERATION'
 - url: https://arxiv.org/abs/2604.12113
   slug: arxiv-2604-12113
   title: 'PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation'
