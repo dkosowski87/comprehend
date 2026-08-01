@@ -266,6 +266,9 @@ papers:
 - url: https://arxiv.org/abs/2601.08828
   slug: arxiv-2601-08828
   title: 'Motion Attribution for Video Generation'
+- url: https://arxiv.org/pdf/2607.26004
+  slug: arxiv-2607-26004
+  title: 'Parallel Decoding Distillation for Fast Image and Video Generation'
 - url: https://arxiv.org/abs/2603.26181
   slug: arxiv-2603-26181
   title: 'GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport'
@@ -284,6 +287,9 @@ papers:
 - url: https://arxiv.org/abs/2405.07992v3
   slug: arxiv-2405-07992
   title: 'MambaOut: Do We Really Need Mamba for Vision?'
+- url: https://arxiv.org/pdf/2607.27380
+  slug: arxiv-2607-27380
+  title: 'VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System'
 - url: https://arxiv.org/abs/2603.19918
   slug: arxiv-2603-19918
   title: 'Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery'
@@ -347,6 +353,12 @@ papers:
 - url: https://arxiv.org/abs/2602.17535
   slug: arxiv-2602-17535
   title: 'LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs'
+- url: https://arxiv.org/pdf/2607.24904
+  slug: arxiv-2607-24904
+  title: 'Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model'
+- url: https://arxiv.org/pdf/2607.19064
+  slug: arxiv-2607-19064
+  title: 'Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing'
 - url: https://arxiv.org/abs/2411.13383
   slug: arxiv-2411-13383
   title: 'Adversarial Diffusion Compression for Real-World Image Super-Resolution'
@@ -479,6 +491,9 @@ papers:
 - url: https://arxiv.org/abs/2603.22650
   slug: arxiv-2603-22650
   title: 'MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping'
+- url: https://arxiv.org/pdf/2606.32026
+  slug: arxiv-2606-32026
+  title: 'AdaJEPA: An Adaptive Latent World Model'
 - url: https://arxiv.org/abs/2303.14158
   slug: arxiv-2303-14158
   title: 'BundleSDF: Neural 6-DoF Tracking and 3D Reconstruction of Unknown Objects'
@@ -512,6 +527,9 @@ papers:
 - url: https://arxiv.org/abs/2604.24833
   slug: arxiv-2604-24833
   title: 'MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives'
+- url: https://arxiv.org/pdf/2607.27180
+  slug: arxiv-2607-27180
+  title: 'HumanCLAW: Can Vision-Language Models Act Through a Body?'
 - url: https://arxiv.org/abs/2602.18993
   slug: arxiv-2602-18993
   title: 'SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models'
@@ -629,6 +647,9 @@ papers:
 - url: https://arxiv.org/abs/2505.20981v2
   slug: arxiv-2505-20981
   title: 'RefAV: Towards Planning-Centric Scenario Mining'
+- url: https://arxiv.org/pdf/2607.12800
+  slug: arxiv-2607-12800
+  title: 'UniVR Thinking in Visual Space for Unified Visual Reasoning'
 - url: https://arxiv.org/abs/2504.04834
   slug: arxiv-2504-04834
   title: 'Learning Affine Correspondences by Integrating Geometric Constraints'
