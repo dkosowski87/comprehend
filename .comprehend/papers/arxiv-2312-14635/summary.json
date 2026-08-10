@@ -21,7 +21,7 @@
   ],
   "problem": [
     "Long-range flow-map advection can preserve vortical detail by avoiding repeated grid interpolation, but accurately marching a backward map requires the entire velocity history; storing that history densely makes the method's memory cost impractical.",
-    "Earlier bidirectional solvers evolve the forward map with interpolation-free Runge\u2013Kutta marching but advect the backward map semi-Lagrangianly. This numerical asymmetry breaks the inverse-map and Jacobian consistency conditions in **4b**, producing transport error and numerical dissipation despite the conceptual symmetry shown in (5a).",
+    "Earlier bidirectional solvers evolve the forward map with interpolation-free Runge–Kutta marching but advect the backward map semi-Lagrangianly. This numerical asymmetry breaks the inverse-map and Jacobian consistency conditions in **4b**, producing transport error and numerical dissipation despite the conceptual symmetry shown in (5a).",
     "Generic implicit neural representations are not a drop-in remedy: pure networks train too slowly, dense or factorized encodings do not allocate capacity to localized vortical structure, and hash grids introduce collisions where all velocity samples matter equally."
   ],
   "solution": [
@@ -156,7 +156,13 @@
         "4b"
       ],
       "page": 4,
-      "figure_number": 2
+      "figure_number": 2,
+      "xref": null,
+      "clip": null,
+      "mermaid_source": null,
+      "manim_scene_path": null,
+      "manim_scene_class": null,
+      "asset_filename": "arxiv-2312-14635-5a.png"
     },
     {
       "id": "5b",
@@ -167,7 +173,13 @@
         "4d"
       ],
       "page": 6,
-      "figure_number": 4
+      "figure_number": 4,
+      "xref": null,
+      "clip": null,
+      "mermaid_source": null,
+      "manim_scene_path": null,
+      "manim_scene_class": null,
+      "asset_filename": "arxiv-2312-14635-5b.png"
     },
     {
       "id": "5c",
@@ -178,7 +190,13 @@
         "4d"
       ],
       "page": 16,
-      "figure_number": 19
+      "figure_number": 19,
+      "xref": null,
+      "clip": null,
+      "mermaid_source": null,
+      "manim_scene_path": null,
+      "manim_scene_class": null,
+      "asset_filename": "arxiv-2312-14635-5c.png"
     }
   ]
 }
