@@ -113,6 +113,9 @@ papers:
 - url: https://arxiv.org/abs/2312.14635
   slug: arxiv-2312-14635
   title: Fluid Simulation on Neural Flow Maps
+- url: https://arxiv.org/abs/2304.07193
+  slug: arvix-2304-07193
+  title: "DINOv2: Learning Robust Visual Features without Supervision"
 - url: https://arxiv.org/abs/2503.11651
   slug: arxiv-2503-11651
   title: 'VGGT: Visual Geometry Grounded Transformer'
